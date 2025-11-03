@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@leaningtech/cheerpx':
+        specifier: ^1.1.7
+        version: 1.1.7
       next:
         specifier: 16.0.1
         version: 16.0.1(@babel/core@7.28.5)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
@@ -298,6 +301,9 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
+
+  '@leaningtech/cheerpx@1.1.7':
+    resolution: {integrity: sha512-9elvMteIpkhXexEYcL/0E8v8tErP16sIaXvEOFi4PG3cJM3kctOcN5Hzzqv3E689UOi2XZ8/9AmsjHPBAQA8UA==}
 
   '@napi-rs/wasm-runtime@0.2.12':
     resolution: {integrity: sha512-ZVWUcfwY4E/yPitQJl481FjFo3K22D6qF0DuFH6Y/nbnE11GY5uguDxZMGXPQ8WQ0128MXQD7TnfHyK4oWoIJQ==}
@@ -1960,6 +1966,8 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
+
+  '@leaningtech/cheerpx@1.1.7': {}
 
   '@napi-rs/wasm-runtime@0.2.12':
     dependencies:
